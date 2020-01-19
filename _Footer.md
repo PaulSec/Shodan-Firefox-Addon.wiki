@@ -1,0 +1,1 @@
+https://github.com/PaulSec/Shodan-Firefox-Addon.wiki.git
